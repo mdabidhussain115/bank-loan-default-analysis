@@ -1,0 +1,432 @@
+{
+  "loans_analysed": 100000,
+  "defaults": 19094,
+  "overall_default_rate_pct": 19.09,
+  "total_loan_amount_usd": 1342188275,
+  "defaulted_loan_amount_usd": 274380275,
+  "defaulted_share_of_amount_pct": 20.44,
+  "principal_lost_usd": 191604979,
+  "recovery_rate_on_defaulted_principal_pct": 30.17,
+  "defaulters": {
+    "avg_loan_amnt": 14370,
+    "median_loan_amnt": 12250,
+    "avg_annual_inc": 65011,
+    "median_annual_inc": 56000,
+    "avg_int_rate_pct": 16.0,
+    "avg_dti": 18.16,
+    "avg_revol_util_pct": 59.7,
+    "avg_loan_to_income": 0.242
+  },
+  "non_defaulters": {
+    "avg_loan_amnt": 13198,
+    "median_loan_amnt": 11650,
+    "avg_annual_inc": 73684,
+    "median_annual_inc": 64000,
+    "avg_int_rate_pct": 13.28,
+    "avg_dti": 15.93,
+    "avg_revol_util_pct": 53.72,
+    "avg_loan_to_income": 0.2
+  },
+  "by_grade": [
+    {
+      "grade": "A",
+      "loans": 16738,
+      "defaults": 1046,
+      "default_rate_pct": 6.25
+    },
+    {
+      "grade": "B",
+      "loans": 30563,
+      "defaults": 4050,
+      "default_rate_pct": 13.25
+    },
+    {
+      "grade": "C",
+      "loans": 25565,
+      "defaults": 5390,
+      "default_rate_pct": 21.08
+    },
+    {
+      "grade": "D",
+      "loans": 15997,
+      "defaults": 4447,
+      "default_rate_pct": 27.8
+    },
+    {
+      "grade": "E",
+      "loans": 7352,
+      "defaults": 2583,
+      "default_rate_pct": 35.13
+    },
+    {
+      "grade": "F",
+      "loans": 3001,
+      "defaults": 1236,
+      "default_rate_pct": 41.19
+    },
+    {
+      "grade": "G",
+      "loans": 784,
+      "defaults": 342,
+      "default_rate_pct": 43.62
+    }
+  ],
+  "by_term": [
+    {
+      "term_months": 36.0,
+      "loans": 78470,
+      "defaults": 12357,
+      "default_rate_pct": 15.75
+    },
+    {
+      "term_months": 60.0,
+      "loans": 21530,
+      "defaults": 6737,
+      "default_rate_pct": 31.29
+    }
+  ],
+  "by_purpose": [
+    {
+      "purpose": "small_business",
+      "loans": 2034,
+      "defaults": 628,
+      "default_rate_pct": 30.88
+    },
+    {
+      "purpose": "other",
+      "loans": 5752,
+      "defaults": 1304,
+      "default_rate_pct": 22.67
+    },
+    {
+      "purpose": "moving",
+      "loans": 826,
+      "defaults": 183,
+      "default_rate_pct": 22.15
+    },
+    {
+      "purpose": "medical",
+      "loans": 1128,
+      "defaults": 229,
+      "default_rate_pct": 20.3
+    },
+    {
+      "purpose": "debt_consolidation",
+      "loans": 57818,
+      "defaults": 11496,
+      "default_rate_pct": 19.88
+    },
+    {
+      "purpose": "vacation",
+      "loans": 614,
+      "defaults": 122,
+      "default_rate_pct": 19.87
+    },
+    {
+      "purpose": "house",
+      "loans": 655,
+      "defaults": 125,
+      "default_rate_pct": 19.08
+    },
+    {
+      "purpose": "home_improvement",
+      "loans": 5932,
+      "defaults": 1012,
+      "default_rate_pct": 17.06
+    },
+    {
+      "purpose": "credit_card",
+      "loans": 20007,
+      "defaults": 3269,
+      "default_rate_pct": 16.34
+    },
+    {
+      "purpose": "major_purchase",
+      "loans": 2525,
+      "defaults": 362,
+      "default_rate_pct": 14.34
+    },
+    {
+      "purpose": "car",
+      "loans": 1547,
+      "defaults": 197,
+      "default_rate_pct": 12.73
+    },
+    {
+      "purpose": "wedding",
+      "loans": 872,
+      "defaults": 106,
+      "default_rate_pct": 12.16
+    }
+  ],
+  "by_home_ownership": [
+    {
+      "home_ownership": "RENT",
+      "loans": 42340,
+      "defaults": 8955,
+      "default_rate_pct": 21.15
+    },
+    {
+      "home_ownership": "OWN",
+      "loans": 8329,
+      "defaults": 1694,
+      "default_rate_pct": 20.34
+    },
+    {
+      "home_ownership": "MORTGAGE",
+      "loans": 49237,
+      "defaults": 8429,
+      "default_rate_pct": 17.12
+    }
+  ],
+  "by_verification": [
+    {
+      "verification_status": "Verified",
+      "loans": 37238,
+      "defaults": 8130,
+      "default_rate_pct": 21.83
+    },
+    {
+      "verification_status": "Source Verified",
+      "loans": 27650,
+      "defaults": 5668,
+      "default_rate_pct": 20.5
+    },
+    {
+      "verification_status": "Not Verified",
+      "loans": 35112,
+      "defaults": 5296,
+      "default_rate_pct": 15.08
+    }
+  ],
+  "by_int_rate_band": [
+    {
+      "_band": "<8%",
+      "loans": 12373,
+      "defaults": 689,
+      "default_rate_pct": 5.57
+    },
+    {
+      "_band": "8-11%",
+      "loans": 15047,
+      "defaults": 1576,
+      "default_rate_pct": 10.47
+    },
+    {
+      "_band": "11-14%",
+      "loans": 26286,
+      "defaults": 4099,
+      "default_rate_pct": 15.59
+    },
+    {
+      "_band": "14-17%",
+      "loans": 23552,
+      "defaults": 5248,
+      "default_rate_pct": 22.28
+    },
+    {
+      "_band": "17-20%",
+      "loans": 14219,
+      "defaults": 4173,
+      "default_rate_pct": 29.35
+    },
+    {
+      "_band": "20%+",
+      "loans": 8523,
+      "defaults": 3309,
+      "default_rate_pct": 38.82
+    }
+  ],
+  "by_income_band": [
+    {
+      "_band": "<30k",
+      "loans": 7851,
+      "defaults": 1940,
+      "default_rate_pct": 24.71
+    },
+    {
+      "_band": "30-50k",
+      "loans": 26830,
+      "defaults": 6100,
+      "default_rate_pct": 22.74
+    },
+    {
+      "_band": "50-75k",
+      "loans": 31502,
+      "defaults": 6086,
+      "default_rate_pct": 19.32
+    },
+    {
+      "_band": "75-100k",
+      "loans": 18123,
+      "defaults": 2858,
+      "default_rate_pct": 15.77
+    },
+    {
+      "_band": "100-150k",
+      "loans": 11595,
+      "defaults": 1565,
+      "default_rate_pct": 13.5
+    },
+    {
+      "_band": "150k+",
+      "loans": 4098,
+      "defaults": 545,
+      "default_rate_pct": 13.3
+    }
+  ],
+  "by_loan_amount_band": [
+    {
+      "_band": "<5k",
+      "loans": 14441,
+      "defaults": 2462,
+      "default_rate_pct": 17.05
+    },
+    {
+      "_band": "5-10k",
+      "loans": 30230,
+      "defaults": 5094,
+      "default_rate_pct": 16.85
+    },
+    {
+      "_band": "10-15k",
+      "loans": 21927,
+      "defaults": 4113,
+      "default_rate_pct": 18.76
+    },
+    {
+      "_band": "15-20k",
+      "loans": 15630,
+      "defaults": 3302,
+      "default_rate_pct": 21.13
+    },
+    {
+      "_band": "20-25k",
+      "loans": 9012,
+      "defaults": 2010,
+      "default_rate_pct": 22.3
+    },
+    {
+      "_band": "25k+",
+      "loans": 8760,
+      "defaults": 2113,
+      "default_rate_pct": 24.12
+    }
+  ],
+  "by_emp_length": [
+    {
+      "_band": "<1 yr",
+      "loans": 8284,
+      "defaults": 1628,
+      "default_rate_pct": 19.65
+    },
+    {
+      "_band": "1-2 yrs",
+      "loans": 16292,
+      "defaults": 2980,
+      "default_rate_pct": 18.29
+    },
+    {
+      "_band": "3-5 yrs",
+      "loans": 21582,
+      "defaults": 3976,
+      "default_rate_pct": 18.42
+    },
+    {
+      "_band": "6-9 yrs",
+      "loans": 19994,
+      "defaults": 3896,
+      "default_rate_pct": 19.49
+    },
+    {
+      "_band": "10+ yrs",
+      "loans": 29971,
+      "defaults": 5549,
+      "default_rate_pct": 18.51
+    }
+  ],
+  "by_dti_band": [
+    {
+      "_band": "<10",
+      "loans": 22409,
+      "defaults": 3166,
+      "default_rate_pct": 14.13
+    },
+    {
+      "_band": "10-15",
+      "loans": 22707,
+      "defaults": 3689,
+      "default_rate_pct": 16.25
+    },
+    {
+      "_band": "15-20",
+      "loans": 22735,
+      "defaults": 4318,
+      "default_rate_pct": 18.99
+    },
+    {
+      "_band": "20-25",
+      "loans": 18036,
+      "defaults": 4005,
+      "default_rate_pct": 22.21
+    },
+    {
+      "_band": "25-30",
+      "loans": 9736,
+      "defaults": 2595,
+      "default_rate_pct": 26.65
+    },
+    {
+      "_band": "30+",
+      "loans": 4377,
+      "defaults": 1321,
+      "default_rate_pct": 30.18
+    }
+  ],
+  "by_delinq": [
+    {
+      "_band": "0",
+      "loans": 83946,
+      "defaults": 15805,
+      "default_rate_pct": 18.83
+    },
+    {
+      "_band": "1",
+      "loans": 11126,
+      "defaults": 2192,
+      "default_rate_pct": 19.7
+    },
+    {
+      "_band": "2",
+      "loans": 3084,
+      "defaults": 668,
+      "default_rate_pct": 21.66
+    },
+    {
+      "_band": "3+",
+      "loans": 1828,
+      "defaults": 427,
+      "default_rate_pct": 23.36
+    }
+  ],
+  "highest_risk_segment": {
+    "definition": "Grade E-G + 60-month term + DTI >= 20",
+    "loans": 3015,
+    "share_of_loans_pct": 3.02,
+    "default_rate_pct": 47.13,
+    "loan_amount_usd": 63080675,
+    "defaulted_amount_usd": 29463250
+  },
+  "low_risk_segment": {
+    "definition": "Grade A-B + 36-month term",
+    "loans": 44382,
+    "share_of_loans_pct": 44.38,
+    "default_rate_pct": 10.32
+  },
+  "what_if_60m_at_36m_rate": {
+    "loans_60m": 21530,
+    "actual_defaults_60m": 6737,
+    "expected_defaults_at_36m_rate": 3390,
+    "defaults_avoided": 3347
+  }
+}
